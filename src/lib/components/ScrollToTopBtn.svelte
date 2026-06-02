@@ -1,7 +1,7 @@
 <script>
 	import { onMount } from 'svelte';
 
-	let hidden = true;
+	let hidden = $state(true);
 
 	onMount(() => {
 		window.addEventListener('scroll', (e) => {
@@ -11,7 +11,13 @@
 	});
 </script>
 
-<a href="#top" class="fixed bottom-8 right-8 bg-black rounded-full p-2 transition-opacity duration-300 {hidden ? 'pointer-events-none opacity-0' : 'opacity-100'}">
+<a
+	href="#top"
+	class="fixed bottom-8 right-8 bg-black rounded-full p-2 transition-opacity duration-300 {hidden
+		? 'pointer-events-none opacity-0'
+		: 'opacity-100'}"
+	aria-label="Scroll to Top"
+>
 	<svg
 		xmlns="http://www.w3.org/2000/svg"
 		fill="none"

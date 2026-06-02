@@ -4,7 +4,7 @@
 	import HomeHero from '$lib/components/pages/HomeHero.svelte';
 	import Projects from '$lib/components/pages/Projects.svelte';
 	import Skills from '$lib/components/pages/Skills.svelte';
-	
+
 	import ScrollToTopBtn from '$lib/components/ScrollToTopBtn.svelte';
 
 	import '../app.css';

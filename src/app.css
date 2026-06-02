@@ -1,29 +1,40 @@
 @import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@theme {
+	--color-brand-dark-gray: #34353a;
+	--color-brand-light-gray: #a1a2a3;
+	--color-brand-white: #fdfdfd;
+	--color-brand-golden: #ffc86b;
+	--color-brand-yellow: #f0bf6c;
+	--color-brand-golden-gray: #3d3e42;
+	--color-brand-blue-gray: #31333b;
+	--color-brand-yellow-shadow: #a6721a;
+
+	--font-display: 'Rubik', sans-serif;
+}
 
 .icon {
-    @apply w-8 h-8 transition-colors duration-300;
+	@apply w-8 h-8 transition-colors duration-300;
 }
 
 * {
-    @apply scroll-smooth;
+	@apply scroll-smooth;
 }
 
 ::-webkit-scrollbar {
-    @apply w-3;
+	@apply w-3;
 }
- 
+
 ::-webkit-scrollbar-track {
-    @apply bg-zinc-900;
+	@apply bg-zinc-900;
 }
 
 ::-webkit-scrollbar-thumb {
-    @apply bg-brand-golden;
+	@apply bg-brand-golden;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    @apply bg-brand-yellow-shadow;
+	@apply bg-brand-yellow-shadow;
 }

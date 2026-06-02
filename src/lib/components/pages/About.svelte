@@ -4,7 +4,12 @@
 		<div class="w-16 shrink-0 mt-4 h-1 bg-brand-golden"></div>
 		<div class="text">
 			<p class="text-lg py-2">
-				Hey, I am Akshat Shukla. I am a fullstack web and game developer, specializing in the <span class="text-brand-golden">Godot Game Engine</span> for gamedev and the <span class="text-brand-golden">MERN</span> stack for webdev. I am also a member at <span class="text-brand-golden">Innogeeks</span>, <span class="text-brand-golden">NSCC</span>
+				Hey, I am Akshat Shukla. I am a fullstack web and game developer, specializing in the <span
+					class="text-brand-golden">Godot Game Engine</span
+				>
+				for gamedev and the <span class="text-brand-golden">MERN</span> stack for webdev. I am also
+				a member at <span class="text-brand-golden">Innogeeks</span>,
+				<span class="text-brand-golden">NSCC</span>
 				and <span class="text-brand-golden">Technocrats</span> @KIET.
 			</p>
 

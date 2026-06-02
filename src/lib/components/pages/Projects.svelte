@@ -1,15 +1,15 @@
 <script>
 	import GithubLogo from '$lib/assets/images/github.svg';
-	import GlobeLogo from "$lib/assets/images/globe.svg";
+	import GlobeLogo from '$lib/assets/images/globe.svg';
 
-	import LoklangImg from "$lib/assets/images/projects/loklang.png";
-	import UrlShortnerRSImg from "$lib/assets/images/projects/urlshortner-rs.png";
-	import BlogTemplateBS4Img from "$lib/assets/images/projects/blog-template-bs4.png";
-	import plotForgeImg from "$lib/assets/images/projects/plotforge.png";
-	import PodcastJSImg from "$lib/assets/images/projects/podcasts-js.png";
-	import VuetifyBlogImg from "$lib/assets/images/projects/vuetify-blog.png";
-	import GodotMazeGenImg from "$lib/assets/images/projects/godot4mazegen.png";
-	import GameFAQsDLImg from "$lib/assets/images/projects/gamefaqs-dl.png";
+	import LoklangImg from '$lib/assets/images/projects/loklang.png';
+	import UrlShortnerRSImg from '$lib/assets/images/projects/urlshortner-rs.png';
+	import BlogTemplateBS4Img from '$lib/assets/images/projects/blog-template-bs4.png';
+	import plotForgeImg from '$lib/assets/images/projects/plotforge.png';
+	import PodcastJSImg from '$lib/assets/images/projects/podcasts-js.png';
+	import VuetifyBlogImg from '$lib/assets/images/projects/vuetify-blog.png';
+	import GodotMazeGenImg from '$lib/assets/images/projects/godot4mazegen.png';
+	import GameFAQsDLImg from '$lib/assets/images/projects/gamefaqs-dl.png';
 
 	const projects = [
 		{
@@ -88,13 +88,13 @@
 
 					<div class="flex gap-4">
 						{#if project.url !== null}
-							<a href="{project.url}" target="_blank">
+							<a href={project.url} target="_blank">
 								<img class="size-6 text-white" src={GlobeLogo} alt="Project Link" />
 							</a>
 						{/if}
 
 						{#if project.github !== null}
-							<a href="{project.github}" target="_blank">
+							<a href={project.github} target="_blank">
 								<img class="size-6 text-white" src={GithubLogo} alt="Github Link" />
 							</a>
 						{/if}
